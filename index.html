@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ko" data-title-en="Studio Today — Indie Game Studio">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Studio Today — 인디 게임 스튜디오</title>
+<meta name="description" content="Studio Today(스튜디오 오늘)는 손에 쥐면 놓기 힘든 작은 게임을 만드는 인디 게임 스튜디오입니다. 모바일·PC 게임을 소개합니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Studio Today — 인디 게임 스튜디오">
+<meta property="og:description" content="오늘도 딱 한 판만 더. 모바일·PC 인디 게임을 만듭니다.">
+<meta property="og:image" content="https://studiotoday.github.io/assets/og-image.jpg">
+<meta property="og:url" content="https://studiotoday.github.io/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/site.css?v=20261203">
+</head>
+<body data-root="" data-page="home">
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Studio Today 홈">
+      <img class="logo-mark" src="assets/logo.svg" alt="">
+      <span class="logo-text">STUDIO <b>TODAY</b></span>
+    </a>
+    <nav class="nav" aria-label="주메뉴" data-en-label="Main menu">
+      <a href="games/" data-en="Games">게임</a>
+      <a href="news/" data-en="News">소식</a>
+      <a href="index.html#about" data-en="About">소개</a>
+    </nav>
+    <div class="top-right">
+      <button class="lang-btn" type="button" aria-label="언어 바꾸기 / Change language">
+        <span data-lang="ko" aria-current="true">KO</span> / <span data-lang="en">EN</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 큰 배너 (넥슨·카카오게임즈식: 배너 + 아래 탭) -->
+  <section class="slider" aria-roledescription="carousel" aria-label="주요 소식" data-en-label="Highlights" style="padding:0">
+    <div class="slides">
+      <!-- 1. 던전 탐사 -->
+      <div class="slide dungeon active" id="slide-1" role="group" aria-roledescription="slide">
+        <div class="bg"><img class="pixelated" src="assets/dungeon/banner-wide.webp" width="1920" height="720" alt=""></div>
+        <div class="shade"></div>
+        <div class="wrap">
+          <div class="slide-copy">
+            <span class="badge brand" data-en="Coming soon · Android">곧 출시 · Android</span>
+            <h2 data-en="Dungeon<br>Expedition">던전 탐사</h2>
+            <p data-en="Collect and upgrade gear, then climb a 25-floor dungeon tower in automatic battles.">장비를 모으고 강화해 25층 던전 탑을 오르는<br>도트 자동 전투 로그라이트 RPG</p>
+            <div class="actions">
+              <a class="btn btn-white" href="games/dungeon.html" data-en="Learn more">자세히 보기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. 브릿지 러시 -->
+      <div class="slide bridge" id="slide-2" role="group" aria-roledescription="slide">
+        <div class="bg"></div>
+        <div class="shade"></div>
+        <div class="phones" aria-hidden="true">
+          <div class="phone tilt-l"><img src="assets/bridge/08_game.webp" width="432" height="960" alt=""></div>
+          <div class="phone tilt-r"><img src="assets/bridge/10_boss.webp" width="432" height="960" alt=""></div>
+        </div>
+        <div class="wrap">
+          <div class="slide-copy">
+            <span class="badge" data-en="In development">개발 중</span>
+            <h2 data-en="Bridge Rush<br><small style='font-size:.5em;opacity:.8'>(working title)</small>">브릿지 러시<br><small style="font-size:.5em;opacity:.8">(가제)</small></h2>
+            <p data-en="Shoot number gates to grow your squad and storm the boss.">숫자 문을 쏴서 병사를 불리고,<br>보스를 향해 돌격하는 캐주얼 러너</p>
+            <div class="actions">
+              <a class="btn btn-glass" href="games/" data-en="See all games">게임 목록 보기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. 스튜디오 -->
+      <div class="slide studio" id="slide-3" role="group" aria-roledescription="slide">
+        <div class="bg"></div>
+        <img class="big-sun" src="assets/logo.svg" width="400" height="400" alt="" aria-hidden="true">
+        <div class="wrap">
+          <div class="slide-copy">
+            <span class="badge">STUDIO TODAY</span>
+            <h2 data-en="Just one more<br>run today.">오늘도<br>딱 한 판만 더.</h2>
+            <p data-en="A small indie studio making games that are easy to pick up and hard to put down.">손에 쥐면 놓기 힘든 작은 게임을 만드는<br>인디 게임 스튜디오입니다.</p>
+            <div class="actions">
+              <a class="btn btn-dark" href="#about" data-en="About us">스튜디오 소개</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="slide-arrow prev" type="button" aria-label="이전 배너" data-en-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+    <button class="slide-arrow next" type="button" aria-label="다음 배너" data-en-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+
+    <div class="slide-tabs">
+      <div class="wrap" role="tablist" aria-label="배너 선택" data-en-label="Choose a slide">
+        <button class="slide-tab" role="tab" aria-selected="true" aria-controls="slide-1"><small data-en="Mobile">모바일</small><span data-en="Dungeon Expedition">던전 탐사</span></button>
+        <button class="slide-tab" role="tab" aria-selected="false" aria-controls="slide-2"><small data-en="In development">개발 중</small><span data-en="Bridge Rush">브릿지 러시</span></button>
+        <button class="slide-tab" role="tab" aria-selected="false" aria-controls="slide-3"><small data-en="Studio">스튜디오</small><span data-en="About Studio Today">Studio Today 소개</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 대표 게임 -->
+  <section id="games">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div><span class="kicker">GAMES</span><h2 data-en="Featured Games">대표 게임</h2></div>
+        <a class="more" href="games/"><span data-en="All games">전체 게임</span> <span aria-hidden="true">›</span></a>
+      </div>
+      <div class="posters" data-games="featured" data-limit="4"></div>
+    </div>
+  </section>
+
+  <!-- 최근 소식 -->
+  <section id="news" class="soft">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div><span class="kicker">NEWS</span><h2 data-en="Latest News">최근 소식</h2></div>
+        <a class="more" href="news/"><span data-en="All news">소식 더 보기</span> <span aria-hidden="true">›</span></a>
+      </div>
+      <div class="news" data-news-cards data-limit="3"></div>
+    </div>
+  </section>
+
+  <!-- 소개 -->
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <span class="kicker">ABOUT</span>
+        <h2 data-en="Small games<br>you can enjoy for a long time">작지만<br>오래 즐길 수 있는 게임</h2>
+        <p data-en="Studio Today is an independent game studio based in Korea. As the name says, we want to make games you open again today — and again tomorrow.">스튜디오 오늘(Studio Today)은 한국의 인디 게임 스튜디오입니다. 이름처럼, 오늘도 다시 켜고 싶어지는 게임을 만들고 싶어요.</p>
+        <p data-en="We draw every character by hand, keep runs short and satisfying, and never force ads on players.">캐릭터는 한 칸 한 칸 직접 그리고, 한 판은 짧고 알차게, 광고는 원할 때만 보도록 만듭니다.</p>
+      </div>
+      <div class="values reveal">
+        <div class="value">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h6v6H3zM15 3h6v6h-6zM9 9h6v6H9zM3 15h6v6H3zM15 15h6v6h-6z"/></svg></div>
+          <h3 data-en="Hand-drawn pixels">직접 그린 도트</h3>
+          <p data-en="Every character and icon is drawn in-house.">캐릭터와 아이콘을 모두 직접 그려요.</p>
+        </div>
+        <div class="value">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></div>
+          <h3 data-en="One more run">한 판 더</h3>
+          <p data-en="Short runs that make you want to try again.">짧게 즐기고, 또 도전하고 싶게.</p>
+        </div>
+        <div class="value">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3 data-en="Fair play">공정한 플레이</h3>
+          <p data-en="Ads only when you choose to watch.">광고는 보고 싶을 때만 봐요.</p>
+        </div>
+        <div class="value">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <h3 data-en="Korean &amp; English">한국어 · English</h3>
+          <p data-en="Our games support both languages.">게임은 두 언어를 지원해요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 문의 -->
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact-box reveal">
+        <div>
+          <span class="kicker">CONTACT</span>
+          <h2 data-en="Let's talk">함께 이야기해요</h2>
+          <p data-en="Questions, bug reports and partnership proposals are all welcome.">게임 문의, 버그 제보, 제휴 제안 모두 환영해요.</p>
+          <span class="mail">megrez7@naver.com</span>
+        </div>
+        <a class="btn btn-brand" href="mailto:megrez7@naver.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          <span data-en="Send an email">메일 보내기</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="logo" href="index.html"><img class="logo-mark" src="assets/logo.svg" alt=""><span>STUDIO <b>TODAY</b></span></a>
+      <nav aria-label="바닥 메뉴" data-en-label="Footer menu">
+        <a href="games/" data-en="Games">게임</a>
+        <a href="news/" data-en="News">소식</a>
+        <a class="strong" href="privacy/dungeon.html" data-en="Privacy Policy (Dungeon Expedition)">개인정보처리방침 (던전 탐사)</a>
+        <a href="mailto:megrez7@naver.com" data-en="Contact">문의</a>
+      </nav>
+    </div>
+    <div class="foot-info">
+      <span data-en="Studio Today">스튜디오 오늘 (Studio Today)</span><span class="bar"></span><a href="mailto:megrez7@naver.com">megrez7@naver.com</a><br>
+      © <span data-year>2026</span> Studio Today. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="assets/data.js?v=20261203"></script>
+<script src="assets/site.js?v=20261203"></script>
+</body>
+</html>

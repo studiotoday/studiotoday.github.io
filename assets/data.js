@@ -1,0 +1,61 @@
+/* Studio Today — 게임·소식 목록 (여기만 고치면 첫 페이지, 게임 페이지, 소식 게시판에 모두 반영돼요)
+
+   게임 추가: games 맨 위(먼저 보일 순서)에 하나 넣기
+     platforms: 'mobile', 'pc' 중 하나 이상
+     status: 'live'(출시) | 'soon'(출시 예정) | 'dev'(개발 중) | 'placeholder'(빈 자리)
+     featured: true 면 첫 페이지 "대표 게임"에 나와요 (최대 4개)
+     link: 상세 페이지가 있으면 주소, 없으면 null
+
+   소식 추가: news 맨 위에 하나 넣기 (최신이 위)
+     cat: 'studio' | 'dungeon' | 'bridge'  (새 게임이면 아래 cats에 한 줄 추가)
+     글 페이지는 news/ 폴더의 기존 글을 복사해서 만들어요.
+*/
+window.ST_DATA = {
+  cats: {
+    studio:  { ko: '스튜디오',  en: 'Studio',              pill: 'brand' },
+    dungeon: { ko: '던전 탐사', en: 'Dungeon Expedition',  pill: 'green' },
+    bridge:  { ko: '브릿지 러시', en: 'Bridge Rush',       pill: 'purple' }
+  },
+
+  games: [
+    {
+      ko: '던전 탐사', en: 'Dungeon Expedition',
+      genreKo: '로그라이트 RPG', genreEn: 'Roguelite RPG',
+      platforms: ['mobile'], status: 'soon', featured: true,
+      poster: 'assets/dungeon/shot-1.webp', posterPos: 'center 30%', pixel: true,
+      link: 'games/dungeon.html'
+    },
+    {
+      ko: '브릿지 러시 (가제)', en: 'Bridge Rush (working title)',
+      genreKo: '캐주얼 러너', genreEn: 'Casual runner',
+      platforms: ['mobile'], status: 'dev', featured: true,
+      poster: 'assets/bridge/02_lobby.webp', posterPos: 'center 20%',
+      link: null
+    },
+    {
+      ko: '첫 PC 게임', en: 'Our first PC game',
+      genreKo: '곧 공개', genreEn: 'Stay tuned',
+      platforms: ['pc'], status: 'placeholder', featured: false,
+      placeholderKo: 'Steam 출시 준비 중', placeholderEn: 'Coming to Steam',
+      link: null
+    }
+  ],
+
+  news: [
+    {
+      date: '2026-12-02', cat: 'studio',
+      ko: 'Studio Today 홈페이지를 열었어요', en: 'The Studio Today website is open',
+      thumb: 'brand', link: 'news/2026-12-02-website.html'
+    },
+    {
+      date: '2026-12-02', cat: 'bridge',
+      ko: '개발 소식: 대포 공성·거인 추격 스테이지 추가', en: 'Dev log: cannon sieges and giant chases join the stage rotation',
+      thumb: 'assets/bridge/10_boss.webp', link: 'news/2026-12-02-bridge-stages.html'
+    },
+    {
+      date: '2026-11-24', cat: 'dungeon',
+      ko: '던전 탐사, 구글 플레이 출시 준비 중', en: 'Dungeon Expedition is getting ready for Google Play',
+      thumb: 'assets/dungeon/feature.webp', thumbPixel: true, link: 'news/2026-11-24-dungeon-ready.html'
+    }
+  ]
+};
