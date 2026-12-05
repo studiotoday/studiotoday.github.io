@@ -48,6 +48,7 @@ def footer(base):
         <a href="{base}games/" data-en="Games">게임</a>
         <a href="{base}news/" data-en="News">소식</a>
         <a class="strong" href="{base}privacy/dungeon.html" data-en="Privacy Policy (Dungeon Expedition)">개인정보처리방침 (던전 탐사)</a>
+        <a class="strong" href="{base}privacy/settlement.html" data-en="Privacy Policy (Zombie Settlement)">개인정보처리방침 (좀비 정착지)</a>
         <a href="mailto:megrez7@naver.com" data-en="Contact">문의</a>
       </nav>
     </div>

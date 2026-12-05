@@ -310,6 +310,9 @@ footer { background: var(--bg-soft); border-top: 1px solid var(--line); padding:
 .shots button:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
 .shots img { width: 100%; aspect-ratio: 1 / 2; object-fit: cover; }
 @media (max-width: 560px) { .shots { grid-auto-columns: 62%; } }
+.shots.wide { grid-auto-columns: 400px; }
+.shots.wide img { aspect-ratio: 16 / 9; image-rendering: pixelated; }
+@media (max-width: 560px) { .shots.wide { grid-auto-columns: 86%; } }
 
 .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 @media (max-width: 1000px) { .features { grid-template-columns: repeat(2, 1fr); } }

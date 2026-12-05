@@ -14,7 +14,8 @@ window.ST_DATA = {
   cats: {
     studio:  { ko: '스튜디오',  en: 'Studio',              pill: 'brand' },
     dungeon: { ko: '던전 탐사', en: 'Dungeon Expedition',  pill: 'green' },
-    bridge:  { ko: '브릿지 러시', en: 'Bridge Rush',       pill: 'purple' }
+    bridge:  { ko: '브릿지 러시', en: 'Bridge Rush',       pill: 'purple' },
+    settlement: { ko: '좀비 정착지', en: 'Zombie Settlement', pill: 'brand' }
   },
 
   games: [
@@ -24,6 +25,13 @@ window.ST_DATA = {
       platforms: ['mobile'], status: 'soon', featured: true,
       poster: 'assets/dungeon/shot-1.webp', posterPos: 'center 30%', pixel: true,
       link: 'games/dungeon.html'
+    },
+    {
+      ko: '좀비 정착지', en: 'Zombie Settlement',
+      genreKo: '정착지 경영 디펜스', genreEn: 'Settlement defense',
+      platforms: ['mobile'], status: 'soon', featured: true,
+      poster: 'assets/settlement/poster.webp', posterPos: 'center', pixel: true,
+      link: 'games/settlement.html'
     },
     {
       ko: '브릿지 러시 (가제)', en: 'Bridge Rush (working title)',
