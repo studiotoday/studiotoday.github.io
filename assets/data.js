@@ -30,7 +30,7 @@ window.ST_DATA = {
       ko: '홀드 더 나이트', en: 'Hold the Night',
       genreKo: '좀비 생존 디펜스', genreEn: 'Zombie survival defense',
       platforms: ['mobile'], status: 'soon', featured: true,
-      poster: 'assets/settlement/poster.webp', posterPos: 'center', pixel: true,
+      poster: 'assets/settlement/poster.webp?v=20261207', posterPos: 'center', pixel: true,
       link: 'games/settlement.html'
     },
     {
