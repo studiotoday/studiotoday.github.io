@@ -181,6 +181,8 @@ a.poster:hover .poster-art img { transform: scale(1.05); }
 .poster .meta { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 13px; font-weight: 600; flex-wrap: wrap; }
 .poster .meta svg { width: 15px; height: 15px; }
 .poster .meta .sep { width: 1px; height: 10px; background: var(--line-strong); }
+.poster .meta .store-ico { display: inline-flex; margin-left: 2px; }
+.poster .meta .store-ico svg { width: 15px; height: 15px; }
 .poster.placeholder .poster-art { box-shadow: none; border: 2px dashed var(--line-strong); background: var(--bg-soft); display: grid; place-items: center; text-align: center; padding: 20px; }
 .poster.placeholder .poster-art svg { width: 48px; height: 48px; color: var(--line-strong); margin: 0 auto 10px; }
 .poster.placeholder .poster-art span { color: var(--muted); font-weight: 700; font-size: 14px; }

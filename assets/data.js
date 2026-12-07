@@ -2,6 +2,7 @@
 
    게임 추가: games 맨 위(먼저 보일 순서)에 하나 넣기
      platforms: 'mobile', 'pc' 중 하나 이상
+     stores: 출시(예정) 스토어 — 'google'(Google Play) | 'apple'(App Store) | 'steam'(Steam) 중 하나 이상
      status: 'live'(출시) | 'soon'(출시 예정) | 'dev'(개발 중) | 'placeholder'(빈 자리)
      featured: true 면 첫 페이지 "대표 게임"에 나와요 (최대 4개)
      link: 상세 페이지가 있으면 주소, 없으면 null
@@ -22,28 +23,28 @@ window.ST_DATA = {
     {
       ko: '던전 탐사', en: 'Dungeon Expedition',
       genreKo: '로그라이트 RPG', genreEn: 'Roguelite RPG',
-      platforms: ['mobile'], status: 'soon', featured: true,
+      platforms: ['mobile'], stores: ['google'], status: 'soon', featured: true,
       poster: 'assets/dungeon/shot-1.webp', posterPos: 'center 30%', pixel: true,
       link: 'games/dungeon.html'
     },
     {
       ko: '홀드 더 나이트', en: 'Hold the Night',
       genreKo: '좀비 생존 디펜스', genreEn: 'Zombie survival defense',
-      platforms: ['mobile'], status: 'soon', featured: true,
+      platforms: ['mobile'], stores: ['google'], status: 'soon', featured: true,
       poster: 'assets/settlement/poster.webp?v=20261207', posterPos: 'center', pixel: true,
       link: 'games/settlement.html'
     },
     {
       ko: '브릿지 러시 (가제)', en: 'Bridge Rush (working title)',
       genreKo: '캐주얼 러너', genreEn: 'Casual runner',
-      platforms: ['mobile'], status: 'dev', featured: true,
+      platforms: ['mobile'], stores: ['google'], status: 'dev', featured: true,
       poster: 'assets/bridge/02_lobby.webp', posterPos: 'center 20%',
       link: null
     },
     {
       ko: '첫 PC 게임', en: 'Our first PC game',
       genreKo: '곧 공개', genreEn: 'Stay tuned',
-      platforms: ['pc'], status: 'placeholder', featured: false,
+      platforms: ['pc'], stores: ['steam'], status: 'placeholder', featured: false,
       placeholderKo: 'Steam 출시 준비 중', placeholderEn: 'Coming to Steam',
       link: null
     }

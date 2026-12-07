@@ -20,7 +20,21 @@
     mobile: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-label="모바일" data-en-label="Mobile"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg>',
     pc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="PC"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>'
   };
+  var STORE = {
+    google: { name: 'Google Play', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17.5a9 9 0 0 1 18 0z" fill="#3ddc84"/><path d="M7.6 10.2 5.6 6.8M16.4 10.2l2-3.4" stroke="#3ddc84" stroke-width="1.7" stroke-linecap="round"/><circle cx="8.6" cy="14" r="1.15" fill="#fff"/><circle cx="15.4" cy="14" r="1.15" fill="#fff"/></svg>' },
+    apple:  { name: 'App Store',   icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>' },
+    steam:  { name: 'Steam',       icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="#1b2838"/><circle cx="15" cy="9.5" r="3" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="9" cy="15" r="2" fill="#fff"/><path d="M9 15 13.3 11" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>' }
+  };
   var BADGE = { live: ['출시', 'Out now'], soon: ['출시 예정', 'Coming soon'], dev: ['개발 중', 'In development'] };
+
+  // 출시(예정) 스토어: 기기 아이콘 옆에 아이콘만 (여러 개여도 같은 줄)
+  function storesHTML(g) {
+    if (!g.stores || !g.stores.length) return '';
+    return g.stores.map(function (k) {
+      var st = STORE[k]; if (!st) return '';
+      return '<span class="store-ico" title="' + st.name + '" role="img" aria-label="' + st.name + '">' + st.icon + '</span>';
+    }).join('');
+  }
 
   function posterHTML(g) {
     var tag = g.link ? 'a' : 'div';
@@ -37,7 +51,7 @@
     var icons = g.platforms.map(function (p) { return ICON[p]; }).join('');
     return '<' + tag + ' class="poster reveal' + (g.status === 'placeholder' ? ' placeholder' : '') + '"' + href + ' data-platform="' + g.platforms.join(' ') + '">' + art +
       '<h3 data-en="' + esc(g.en) + '">' + esc(g.ko) + '</h3>' +
-      '<div class="meta"><span data-en="' + esc(g.genreEn) + '">' + esc(g.genreKo) + '</span><span class="sep"></span>' + icons + '</div></' + tag + '>';
+      '<div class="meta"><span data-en="' + esc(g.genreEn) + '">' + esc(g.genreKo) + '</span><span class="sep"></span>' + icons + storesHTML(g) + '</div></' + tag + '>';
   }
 
   function catOf(n) { return DATA.cats[n.cat] || { ko: n.cat, en: n.cat, pill: 'brand' }; }
