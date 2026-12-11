@@ -84,6 +84,8 @@ def main():
         for f in files:
             if not f.endswith('.html'):
                 continue
+            if f.startswith('google') and len(f) < 30:  # 구글 사이트 인증 파일은 절대 건드리지 않음
+                continue
             path = os.path.join(dirpath, f)
             s = open(path, encoding='utf-8').read()
             if f == '404.html':  # 404는 메뉴 없이 보안 설정만
