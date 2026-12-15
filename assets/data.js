@@ -23,7 +23,7 @@ window.ST_DATA = {
     {
       ko: '던전 탐사', en: 'Dungeon Expedition',
       genreKo: '로그라이트 RPG', genreEn: 'Roguelite RPG',
-      platforms: ['mobile'], stores: ['google'], status: 'soon', featured: true,
+      platforms: ['mobile'], stores: ['google'], status: 'live', featured: true,
       poster: 'assets/dungeon/shot-1.webp', posterPos: 'center 30%', pixel: true,
       link: 'games/dungeon.html'
     },
@@ -51,6 +51,11 @@ window.ST_DATA = {
   ],
 
   news: [
+    {
+      date: '2026-12-14', cat: 'dungeon',
+      ko: '던전 탐사, 구글 플레이 정식 출시', en: 'Dungeon Expedition is out now on Google Play',
+      thumb: 'assets/dungeon/feature.webp', thumbPixel: true, link: 'news/2026-12-14-dungeon-launch.html'
+    },
     {
       date: '2026-12-02', cat: 'studio',
       ko: 'Studio Today 홈페이지를 열었어요', en: 'The Studio Today website is open',
