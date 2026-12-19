@@ -18,7 +18,8 @@ window.ST_DATA = {
     studio:  { ko: '스튜디오',  en: 'Studio',              pill: 'brand' },
     dungeon: { ko: '던전 탐사', en: 'Dungeon Expedition',  pill: 'green' },
     bridge:  { ko: '브릿지 러시', en: 'Bridge Rush',       pill: 'purple' },
-    settlement: { ko: '홀드 더 나이트', en: 'Hold the Night', pill: 'brand' }
+    settlement: { ko: '홀드 더 나이트', en: 'Hold the Night', pill: 'brand' },
+    junkgold: { ko: '정크골드', en: 'Junk Gold', pill: 'purple' }
   },
 
   games: [
@@ -32,9 +33,16 @@ window.ST_DATA = {
     {
       ko: '홀드 더 나이트', en: 'Hold the Night',
       genreKo: '좀비 생존 디펜스', genreEn: 'Zombie survival defense',
-      platforms: ['mobile'], stores: ['google'], status: 'soon', featured: true,
+      platforms: ['mobile'], stores: ['google'], status: 'live', featured: true,
       poster: 'assets/settlement/poster.webp?v=20261207', posterPos: 'center', pixel: true,
       link: 'games/settlement.html'
+    },
+    {
+      ko: '정크골드 (가제)', en: 'Junk Gold (working title)',
+      genreKo: '골동품 상자 개봉', genreEn: 'Antique box opening',
+      platforms: ['mobile'], stores: ['google'], status: 'dev', featured: true,
+      poster: 'assets/junkgold/shot-1.webp', posterPos: 'center', pixel: true,
+      link: 'news/2026-12-19-junkgold-dev.html'
     },
     {
       ko: '브릿지 러시 (가제)', en: 'Bridge Rush (working title)',
@@ -53,6 +61,21 @@ window.ST_DATA = {
   ],
 
   news: [
+    {
+      date: '2026-12-19', cat: 'notice',
+      ko: '홀드 더 나이트 1.0.1·1.0.2 업데이트 안내', en: 'Hold the Night 1.0.1 & 1.0.2 update notes',
+      thumb: 'assets/settlement/icon.webp', thumbPixel: true, link: 'news/2026-12-19-settlement-1-0-2.html'
+    },
+    {
+      date: '2026-12-19', cat: 'settlement',
+      ko: '홀드 더 나이트, 구글 플레이 정식 출시', en: 'Hold the Night is out now on Google Play',
+      thumb: 'assets/settlement/banner-wide.webp', thumbPixel: true, link: 'news/2026-12-19-settlement-launch.html'
+    },
+    {
+      date: '2026-12-19', cat: 'junkgold',
+      ko: '개발 소식: 새 게임 정크골드를 만들고 있어요', en: 'Dev log: our new game, Junk Gold',
+      thumb: 'assets/junkgold/shot-1.webp', thumbPixel: true, link: 'news/2026-12-19-junkgold-dev.html'
+    },
     {
       date: '2026-12-19', cat: 'notice',
       ko: '던전 탐사 1.0.1 업데이트 안내', en: 'Dungeon Expedition 1.0.1 update notes',
