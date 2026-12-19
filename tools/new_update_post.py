@@ -137,7 +137,7 @@ def main():
         sys.exit('data.js 에서 news 목록을 못 찾았어요')
     open(dp, 'w', encoding='utf-8').write(s.replace('  news: [\n', entry, 1))
     print('만들었어요:', os.path.relpath(out, ROOT))
-    print('다음: python tools/apply_layout.py → 미리보기 확인 → 승인 후 push')
+    print('다음: python tools/apply_layout.py → 미리보기 확인 → 바로 push')
 
 
 if __name__ == '__main__':
