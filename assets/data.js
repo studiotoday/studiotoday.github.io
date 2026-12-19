@@ -8,7 +8,8 @@
      link: 상세 페이지가 있으면 주소, 없으면 null
 
    소식 추가: news 맨 위에 하나 넣기 (최신이 위)
-     cat: 'notice'(공지) | 'studio' | 'dungeon' | 'bridge'  (새 게임이면 아래 cats에 한 줄 추가)
+     cat: 'notice'(공지: 점검·정책 같은 전체 안내) | 'studio' | 'dungeon' | 'bridge'  (새 게임이면 아래 cats에 한 줄 추가)
+     게임 업데이트 안내는 공지가 아니라 그 게임 분류로 올려요 (tools/new_update_post.py)
      pinned: true 면 소식 게시판 맨 위에 고정돼요 (중요한 공지만)
      글 페이지는 news/ 폴더의 기존 글을 복사해서 만들어요.
 */
@@ -62,7 +63,7 @@ window.ST_DATA = {
 
   news: [
     {
-      date: '2026-12-19', cat: 'notice',
+      date: '2026-12-19', cat: 'settlement',
       ko: '홀드 더 나이트 1.0.1·1.0.2 업데이트 안내', en: 'Hold the Night 1.0.1 & 1.0.2 update notes',
       thumb: 'assets/settlement/icon.webp', thumbPixel: true, link: 'news/2026-12-19-settlement-1-0-2.html'
     },
@@ -72,7 +73,7 @@ window.ST_DATA = {
       thumb: 'assets/junkgold/shot-1.webp', thumbPixel: true, link: 'news/2026-12-19-junkgold-dev.html'
     },
     {
-      date: '2026-12-18', cat: 'notice',
+      date: '2026-12-18', cat: 'dungeon',
       ko: '던전 탐사 1.0.1 업데이트 안내', en: 'Dungeon Expedition 1.0.1 update notes',
       thumb: 'assets/dungeon/icon.webp', thumbPixel: true, link: 'news/2026-12-19-dungeon-1-0-1.html'
     },

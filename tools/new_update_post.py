@@ -1,4 +1,4 @@
-"""게임 업데이트 공지를 한 번에 만들어요 (소식 > 공지).
+"""게임 업데이트 안내 글을 한 번에 만들어요 (소식 > 그 게임 분류).
 
     python tools/new_update_post.py 메모.txt
 
@@ -15,19 +15,19 @@
 
 하는 일
   1. news/<날짜>-<게임>-<버전>.html 글을 만들어요 (제목: "<게임> <버전> 업데이트 안내").
-  2. assets/data.js 의 news 맨 위에 '공지'로 한 줄 넣어요.
+  2. assets/data.js 의 news 맨 위에 그 게임 분류로 한 줄 넣어요.
   3. 메뉴·바닥글을 맞추려면 이어서 python tools/apply_layout.py 를 실행하세요.
-공개(push)는 승인받은 뒤에 해요.
+확인했으면 바로 push 해요 (홈페이지는 승인 없이 올려도 된다고 했어요, 2026-12-19).
 """
 import html, os, re, sys
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 
-GAMES = {  # 키: (한국어, 영어, 표지, 목록 그림, 게임 페이지)
-    'dungeon':    ('던전 탐사', 'Dungeon Expedition', 'assets/dungeon/feature.webp', 'assets/dungeon/icon.webp', 'games/dungeon.html'),
-    'settlement': ('홀드 더 나이트', 'Hold the Night', 'assets/settlement/banner-wide.webp', 'assets/settlement/icon.webp', 'games/settlement.html'),
-    'junkgold':   ('정크골드', 'Junk Gold', 'assets/junkgold/shot-1.webp', 'assets/junkgold/shot-1.webp', 'games/'),
-    'bridge':     ('브릿지 러시', 'Bridge Rush', 'assets/bridge/02_lobby.webp', 'assets/bridge/02_lobby.webp', 'games/'),
+GAMES = {  # 키(=data.js 분류): (한국어, 영어, 표지, 목록 그림, 게임 페이지, 분류 색)
+    'dungeon':    ('던전 탐사', 'Dungeon Expedition', 'assets/dungeon/feature.webp', 'assets/dungeon/icon.webp', 'games/dungeon.html', 'green'),
+    'settlement': ('홀드 더 나이트', 'Hold the Night', 'assets/settlement/banner-wide.webp', 'assets/settlement/icon.webp', 'games/settlement.html', 'brand'),
+    'junkgold':   ('정크골드', 'Junk Gold', 'assets/junkgold/shot-1.webp', 'assets/junkgold/shot-1.webp', 'games/', 'purple'),
+    'bridge':     ('브릿지 러시', 'Bridge Rush', 'assets/bridge/02_lobby.webp', 'assets/bridge/02_lobby.webp', 'games/', 'purple'),
 }
 MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 
@@ -70,7 +70,7 @@ def main():
         sys.exit(__doc__)
     meta, lines = parse(sys.argv[1])
     g, ver, date = meta['game'], meta['version'], meta['date']
-    ko, en, cover, thumb, page = GAMES[g]
+    ko, en, cover, thumb, page, pill = GAMES[g]
     y, m, d = date.split('-')
     dot, en_date = f'{y}.{m}.{d}', f'{MONTHS[int(m) - 1]} {int(d)}, {y}'
     ko_title, en_title = f'{ko} {ver} 업데이트 안내', f'{en} {ver} update notes'
@@ -90,8 +90,8 @@ def main():
     body = f'''<main class="page-body">
   <article class="wrap post">
     <div class="post-head">
-      <div class="crumb"><a href="./" data-en="News">소식</a> <span>›</span> <span data-en="Notice">공지</span></div>
-      <span class="pill ink" data-en="Notice">공지</span>
+      <div class="crumb"><a href="./" data-en="News">소식</a> <span>›</span> <span data-en="{html.escape(en)}">{html.escape(ko)}</span></div>
+      <span class="pill {pill}" data-en="{html.escape(en)}">{html.escape(ko)}</span>
       <h1 data-en="{html.escape(en_title)}">{html.escape(ko_title)}</h1>
       <time datetime="{date}">{dot}</time>
     </div>
@@ -128,7 +128,7 @@ def main():
     s = open(dp, encoding='utf-8').read()
     entry = f"""  news: [
     {{
-      date: '{date}', cat: 'notice',
+      date: '{date}', cat: '{g}',
       ko: '{ko_title}', en: '{en_title}',
       thumb: '{thumb}', thumbPixel: true, link: 'news/{slug}.html'
     }},
