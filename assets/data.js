@@ -67,19 +67,19 @@ window.ST_DATA = {
       thumb: 'assets/settlement/icon.webp', thumbPixel: true, link: 'news/2026-12-19-settlement-1-0-2.html'
     },
     {
-      date: '2026-12-19', cat: 'settlement',
-      ko: '홀드 더 나이트, 구글 플레이 정식 출시', en: 'Hold the Night is out now on Google Play',
-      thumb: 'assets/settlement/banner-wide.webp', thumbPixel: true, link: 'news/2026-12-19-settlement-launch.html'
-    },
-    {
       date: '2026-12-19', cat: 'junkgold',
       ko: '개발 소식: 새 게임 정크골드를 만들고 있어요', en: 'Dev log: our new game, Junk Gold',
       thumb: 'assets/junkgold/shot-1.webp', thumbPixel: true, link: 'news/2026-12-19-junkgold-dev.html'
     },
     {
-      date: '2026-12-19', cat: 'notice',
+      date: '2026-12-18', cat: 'notice',
       ko: '던전 탐사 1.0.1 업데이트 안내', en: 'Dungeon Expedition 1.0.1 update notes',
       thumb: 'assets/dungeon/icon.webp', thumbPixel: true, link: 'news/2026-12-19-dungeon-1-0-1.html'
+    },
+    {
+      date: '2026-12-14', cat: 'settlement',
+      ko: '홀드 더 나이트, 구글 플레이 정식 출시', en: 'Hold the Night is out now on Google Play',
+      thumb: 'assets/settlement/banner-wide.webp', thumbPixel: true, link: 'news/2026-12-19-settlement-launch.html'
     },
     {
       date: '2026-12-14', cat: 'dungeon',
