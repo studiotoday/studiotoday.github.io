@@ -63,6 +63,11 @@ window.ST_DATA = {
 
   news: [
     {
+      date: '2026-12-19', cat: 'dungeon',
+      ko: '던전 탐사 1.0.2 업데이트 안내', en: 'Dungeon Expedition 1.0.2 update notes',
+      thumb: 'assets/dungeon/icon.webp', thumbPixel: true, link: 'news/2026-12-19-dungeon-1-0-2.html'
+    },
+    {
       date: '2026-12-19', cat: 'settlement',
       ko: '홀드 더 나이트 1.0.2 업데이트 안내', en: 'Hold the Night 1.0.2 update notes',
       thumb: 'assets/settlement/icon.webp', thumbPixel: true, link: 'news/2026-12-19-settlement-1-0-2.html'
