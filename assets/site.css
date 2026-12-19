@@ -202,6 +202,9 @@ a.news-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px)
 .pill.brand { background: var(--brand-soft); color: var(--brand-deep); }
 .pill.purple { background: var(--purple-soft); color: var(--purple); }
 .pill.green { background: var(--green-soft); color: var(--green); }
+.pill.ink { background: var(--ink); color: #fff; }
+.board-row.pinned { background: var(--bg-soft); }
+.board-row.pinned .board-title { font-weight: 800; }
 .news-card h3 { margin: 0; font-size: 17px; line-height: 1.45; }
 .news-card time { color: var(--muted); font-size: 13px; margin-top: auto; }
 
@@ -272,6 +275,17 @@ a.news-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px)
 .contact-box .kicker { color: var(--brand); }
 .contact-box > * { position: relative; z-index: 1; }
 @media (max-width: 560px) { .contact-box { padding: 30px 22px; } }
+.contact-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn-copy { background: rgba(255,255,255,.12); color: #fff; }
+.btn-copy:hover { background: rgba(255,255,255,.22); }
+/* 개인정보처리방침 모음 */
+.policy-list { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; }
+.doc .policy-list a { display: flex; align-items: center; gap: 16px; padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--text); transition: border-color .15s, box-shadow .15s; }
+.policy-list a:hover { border-color: var(--text); box-shadow: var(--shadow); }
+.policy-list img { width: 52px; height: 52px; border-radius: 12px; image-rendering: pixelated; flex: none; }
+.policy-list b { display: block; font-size: 17px; }
+.policy-list small { color: var(--muted); font-size: 14px; }
+.policy-list .go { margin-left: auto; color: var(--muted); font-weight: 700; }
 
 /* ---------- 푸터 ---------- */
 footer { background: var(--bg-soft); border-top: 1px solid var(--line); padding: 40px 0 48px; color: var(--muted); font-size: 14px; }

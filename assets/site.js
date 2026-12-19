@@ -66,7 +66,7 @@
   }
   function newsRowHTML(n) {
     var c = catOf(n);
-    return '<li><a class="board-row" href="' + esc(url(n.link)) + '"><span class="pill ' + c.pill + '" data-en="' + esc(c.en) + '">' + esc(c.ko) + '</span>' +
+    return '<li><a class="board-row' + (n.pinned ? ' pinned' : '') + '" href="' + esc(url(n.link)) + '"><span class="pill ' + c.pill + '" data-en="' + esc(c.en) + '">' + esc(c.ko) + '</span>' +
       '<span class="board-title" data-en="' + esc(n.en) + '">' + esc(n.ko) + '</span><time datetime="' + n.date + '">' + dot(n.date) + '</time></a></li>';
   }
 
@@ -98,6 +98,8 @@
       cats.map(function (k) { return '<button class="tab" role="tab" aria-selected="false" data-cat="' + k + '"><span data-en="' + esc(DATA.cats[k].en) + '">' + esc(DATA.cats[k].ko) + '</span></button>'; }).join('');
     renderBoard = function () {
       var list = DATA.news.filter(function (n) { return cat === 'all' || n.cat === cat; });
+      // 고정 공지(pinned)는 항상 맨 위
+      list = list.filter(function (n) { return n.pinned; }).concat(list.filter(function (n) { return !n.pinned; }));
       var pages = Math.max(1, Math.ceil(list.length / PER));
       if (page > pages) page = pages;
       listEl.innerHTML = list.slice((page - 1) * PER, page * PER).map(newsRowHTML).join('');
@@ -250,6 +252,27 @@
   } else {
     rev.forEach(function (el) { el.classList.add('in'); });
   }
+
+  /* ---------- 메일 주소 복사 (메일 앱이 없는 PC용) ---------- */
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = btn.getAttribute('data-copy');
+      var label = btn.querySelector('span');
+      function done(ok) {
+        var en = root.lang === 'en';
+        var old = label.innerHTML;
+        label.innerHTML = ok ? (en ? 'Copied!' : '복사했어요!') : text;
+        setTimeout(function () { label.innerHTML = old; }, 1800);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+      } else {
+        var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select();
+        var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(t); done(ok);
+      }
+    });
+  });
 
   /* ---------- 연도 ---------- */
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });

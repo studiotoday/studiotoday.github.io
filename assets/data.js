@@ -8,11 +8,13 @@
      link: 상세 페이지가 있으면 주소, 없으면 null
 
    소식 추가: news 맨 위에 하나 넣기 (최신이 위)
-     cat: 'studio' | 'dungeon' | 'bridge'  (새 게임이면 아래 cats에 한 줄 추가)
+     cat: 'notice'(공지) | 'studio' | 'dungeon' | 'bridge'  (새 게임이면 아래 cats에 한 줄 추가)
+     pinned: true 면 소식 게시판 맨 위에 고정돼요 (중요한 공지만)
      글 페이지는 news/ 폴더의 기존 글을 복사해서 만들어요.
 */
 window.ST_DATA = {
   cats: {
+    notice:  { ko: '공지',      en: 'Notice',              pill: 'ink' },
     studio:  { ko: '스튜디오',  en: 'Studio',              pill: 'brand' },
     dungeon: { ko: '던전 탐사', en: 'Dungeon Expedition',  pill: 'green' },
     bridge:  { ko: '브릿지 러시', en: 'Bridge Rush',       pill: 'purple' },
@@ -51,6 +53,11 @@ window.ST_DATA = {
   ],
 
   news: [
+    {
+      date: '2026-12-19', cat: 'notice',
+      ko: '던전 탐사 1.0.1 업데이트 안내', en: 'Dungeon Expedition 1.0.1 update notes',
+      thumb: 'assets/dungeon/icon.webp', thumbPixel: true, link: 'news/2026-12-19-dungeon-1-0-1.html'
+    },
     {
       date: '2026-12-14', cat: 'dungeon',
       ko: '던전 탐사, 구글 플레이 정식 출시', en: 'Dungeon Expedition is out now on Google Play',

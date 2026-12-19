@@ -47,9 +47,8 @@ def footer(base):
       <nav aria-label="바닥 메뉴" data-en-label="Footer menu">
         <a href="{base}games/" data-en="Games">게임</a>
         <a href="{base}news/" data-en="News">소식</a>
-        <a class="strong" href="{base}privacy/dungeon.html" data-en="Privacy Policy (Dungeon Expedition)">개인정보처리방침 (던전 탐사)</a>
-        <a class="strong" href="{base}privacy/settlement.html" data-en="Privacy Policy (Hold the Night)">개인정보처리방침 (홀드 더 나이트)</a>
-        <a href="mailto:megrez7@naver.com" data-en="Contact">문의</a>
+        <a class="strong" href="{base}privacy/" data-en="Privacy Policy">개인정보처리방침</a>
+        <a href="{base}index.html#contact" data-en="Contact">문의</a>
       </nav>
     </div>
     <div class="foot-info">
