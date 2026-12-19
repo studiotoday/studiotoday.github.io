@@ -23,6 +23,10 @@ GitHub Pages로 올리는 스튜디오 홈페이지예요. 주소: **https://stu
 | `tools/make_banner.py` | 던전 탐사 와이드 배너(글자 없음) 만들기. 게임의 도트 그림으로 그려요 |
 
 ## 자주 할 일
+- **업데이트 공지 올리기** (게임 새 버전이 스토어에 올라갈 때마다)
+  1. 메모 파일에 게임·버전·날짜·바뀐 점(한국어/영어)을 써요. 모양은 `tools/new_update_post.py` 맨 위에 있어요.
+  2. `python tools/new_update_post.py 메모.txt` → 글이 만들어지고 `data.js` 맨 위에 '공지'로 들어가요.
+  3. `python tools/apply_layout.py` 실행 → 미리보기 확인 → push.
 - **소식 올리기**
   1. `news/`의 글 하나를 복사해 이름을 `날짜-이름.html`로 바꾸고 제목·날짜·본문(한국어 `data-only="ko"`, 영어 `data-only="en"`)을 고쳐요.
   2. `assets/data.js`의 `news` **맨 위**에 한 줄 추가해요. 그러면 첫 페이지 "최근 소식"과 게시판에 바로 나와요.

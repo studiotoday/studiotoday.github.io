@@ -248,6 +248,7 @@ a.news-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px)
 .post-cover.phones-row img { width: 30%; max-width: 200px; border-radius: 18px; border: 6px solid #15151b; }
 .post-body { font-size: 17px; color: var(--text-2); line-height: 1.8; }
 .post-body h2 { font-size: 21px; color: var(--text); margin: 36px 0 10px; }
+.post-body h2 .ver-date { font-size: 14px; font-weight: 600; color: var(--muted); margin-left: 8px; }
 .post-body ul { padding-left: 1.2rem; }
 .post-body li { margin-bottom: 6px; }
 .post-body a { color: var(--brand-deep); font-weight: 700; text-decoration: underline; }
