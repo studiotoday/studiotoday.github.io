@@ -39,11 +39,11 @@ window.ST_DATA = {
       link: 'games/settlement.html'
     },
     {
-      ko: '정크골드 (가제)', en: 'Junk Gold (working title)',
+      ko: '정크골드', en: 'Junk Gold',
       genreKo: '골동품 상자 개봉', genreEn: 'Antique box opening',
-      platforms: ['mobile'], stores: ['google'], status: 'dev', featured: true,
+      platforms: ['mobile'], stores: ['google'], status: 'live', featured: true,
       poster: 'assets/junkgold/shot-1.webp', posterPos: 'center', pixel: true,
-      link: 'news/2026-12-19-junkgold-dev.html'
+      link: 'news/2026-12-20-junkgold-0-14-0.html'
     },
     {
       ko: '브릿지 러시 (가제)', en: 'Bridge Rush (working title)',
@@ -62,6 +62,11 @@ window.ST_DATA = {
   ],
 
   news: [
+    {
+      date: '2026-12-20', cat: 'junkgold',
+      ko: '정크골드 출시 안내', en: 'Junk Gold is out',
+      thumb: 'assets/junkgold/shot-1.webp', thumbPixel: true, link: 'news/2026-12-20-junkgold-0-14-0.html'
+    },
     {
       date: '2026-12-19', cat: 'dungeon',
       ko: '던전 탐사 1.0.2 업데이트 안내', en: 'Dungeon Expedition 1.0.2 update notes',
