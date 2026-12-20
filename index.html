@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/site.css?v=202612192">
+<link rel="stylesheet" href="assets/site.css?v=202612201">
 </head>
 <body data-root="" data-page="home">
 
@@ -62,8 +62,44 @@
         </div>
       </div>
 
-      <!-- 2. 브릿지 러시 -->
-      <div class="slide bridge" id="slide-2" role="group" aria-roledescription="slide">
+      <!-- 2. 홀드 더 나이트 -->
+      <div class="slide settlement" id="slide-2" role="group" aria-roledescription="slide">
+        <div class="bg"><img class="pixelated" src="assets/settlement/banner-wide.webp" width="1920" height="720" alt=""></div>
+        <div class="shade"></div>
+        <div class="wrap">
+          <div class="slide-copy">
+            <span class="badge brand" data-en="Out now · Android">출시 · Android</span>
+            <h2 data-en="Hold<br>the Night">홀드 더 나이트</h2>
+            <p data-en="Work by day, hold the wall by night. Lead your survivors and defend the settlement.">낮엔 일하고 밤엔 막아라!<br>생존자를 이끌고 방벽을 지키는 좀비 생존 디펜스</p>
+            <div class="actions">
+              <a class="btn btn-white" href="games/settlement.html" data-en="Learn more">자세히 보기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. 정크골드 -->
+      <div class="slide junkgold" id="slide-3" role="group" aria-roledescription="slide">
+        <div class="bg"></div>
+        <div class="shade"></div>
+        <div class="shots-fan" aria-hidden="true">
+          <div class="shot tilt-l"><img class="pixelated" src="assets/junkgold/shot-3.webp" width="1440" height="810" alt=""></div>
+          <div class="shot tilt-r"><img class="pixelated" src="assets/junkgold/shot-1.webp" width="1440" height="810" alt=""></div>
+        </div>
+        <div class="wrap">
+          <div class="slide-copy">
+            <span class="badge" data-en="In development">개발 중</span>
+            <h2 data-en="Junk Gold<br><small style='font-size:.5em;opacity:.8'>(working title)</small>">정크골드<br><small style="font-size:.5em;opacity:.8">(가제)</small></h2>
+            <p data-en="Open old boxes, appraise what's inside and hope for a jackpot.">낡은 상자를 직접 뜯고 감정해서<br>대박을 노리는 골동품 가게 게임</p>
+            <div class="actions">
+              <a class="btn btn-glass" href="news/2026-12-19-junkgold-dev.html" data-en="Read the dev log">개발 소식 보기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. 브릿지 러시 -->
+      <div class="slide bridge" id="slide-4" role="group" aria-roledescription="slide">
         <div class="bg"></div>
         <div class="shade"></div>
         <div class="phones" aria-hidden="true">
@@ -81,22 +117,6 @@
           </div>
         </div>
       </div>
-
-      <!-- 3. 스튜디오 -->
-      <div class="slide studio" id="slide-3" role="group" aria-roledescription="slide">
-        <div class="bg"></div>
-        <img class="big-sun" src="assets/logo.svg" width="400" height="400" alt="" aria-hidden="true">
-        <div class="wrap">
-          <div class="slide-copy">
-            <span class="badge">STUDIO TODAY</span>
-            <h2 data-en="Just one more<br>run today.">오늘도<br>딱 한 판만 더.</h2>
-            <p data-en="A small indie studio making games that are easy to pick up and hard to put down.">손에 쥐면 놓기 힘든 작은 게임을 만드는<br>인디 게임 스튜디오입니다.</p>
-            <div class="actions">
-              <a class="btn btn-dark" href="#about" data-en="About us">스튜디오 소개</a>
-            </div>
-          </div>
-        </div>
-      </div>
     </div>
 
     <button class="slide-arrow prev" type="button" aria-label="이전 배너" data-en-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
@@ -104,9 +124,10 @@
 
     <div class="slide-tabs">
       <div class="wrap" role="tablist" aria-label="배너 선택" data-en-label="Choose a slide">
-        <button class="slide-tab" role="tab" aria-selected="true" aria-controls="slide-1"><small data-en="Mobile">모바일</small><span data-en="Dungeon Expedition">던전 탐사</span></button>
-        <button class="slide-tab" role="tab" aria-selected="false" aria-controls="slide-2"><small data-en="In development">개발 중</small><span data-en="Bridge Rush">브릿지 러시</span></button>
-        <button class="slide-tab" role="tab" aria-selected="false" aria-controls="slide-3"><small data-en="Studio">스튜디오</small><span data-en="About Studio Today">Studio Today 소개</span></button>
+        <button class="slide-tab" role="tab" aria-selected="true" aria-controls="slide-1"><small data-en="Out now">출시</small><span data-en="Dungeon Expedition">던전 탐사</span></button>
+        <button class="slide-tab" role="tab" aria-selected="false" aria-controls="slide-2"><small data-en="Out now">출시</small><span data-en="Hold the Night">홀드 더 나이트</span></button>
+        <button class="slide-tab" role="tab" aria-selected="false" aria-controls="slide-3"><small data-en="In development">개발 중</small><span data-en="Junk Gold">정크골드</span></button>
+        <button class="slide-tab" role="tab" aria-selected="false" aria-controls="slide-4"><small data-en="In development">개발 중</small><span data-en="Bridge Rush">브릿지 러시</span></button>
       </div>
     </div>
   </section>

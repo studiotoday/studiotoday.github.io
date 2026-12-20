@@ -89,6 +89,17 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brand); outline
 .phone.tilt-l { transform: rotate(-6deg) translateY(18px); }
 .phone.tilt-r { transform: rotate(5deg) translateY(-10px); }
 
+/* 정크골드 슬라이드: 어두운 가게 느낌 + 가로 화면 두 장 */
+.slide.junkgold .bg { background: radial-gradient(80% 90% at 72% 40%, #7a4a22 0%, #3d2412 50%, #1c110a 100%); }
+.slide.junkgold .bg::after { content: ""; position: absolute; inset: 0; background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 2px, transparent 2px 46px); }
+.slide.junkgold .shade { background: linear-gradient(90deg, rgba(20,10,4,.6), rgba(20,10,4,0) 60%); }
+.shots-fan { position: absolute; right: max(24px, calc((100vw - var(--wrap)) / 2 + 24px)); top: 46%; transform: translateY(-50%); display: flex; align-items: center; z-index: -1; }
+.shots-fan .shot { width: 330px; border-radius: 14px; padding: 7px; background: #15151b; box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+.shots-fan .shot + .shot { margin-left: -70px; }
+.shots-fan .shot img { display: block; width: 100%; border-radius: 9px; aspect-ratio: 16 / 9; object-fit: cover; }
+.shots-fan .tilt-l { transform: rotate(-5deg) translateY(22px); }
+.shots-fan .tilt-r { transform: rotate(4deg) translateY(-18px); }
+
 /* 스튜디오 슬라이드: 밝은 배경 */
 .slide.studio { color: var(--text); }
 .slide.studio .bg { background: linear-gradient(120deg, #fff7ec 0%, #ffe6c7 55%, #ffd3a1 100%); }
@@ -123,6 +134,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brand); outline
   .phone { width: 140px; border-radius: 22px; padding: 6px; }
   .phone img { border-radius: 17px; }
   .slide.bridge .shade { background: linear-gradient(0deg, rgba(30,18,80,.9) 0%, rgba(30,18,80,.4) 40%, rgba(30,18,80,0) 60%); }
+  .shots-fan { right: 50%; top: 26px; transform: translateX(50%); }
+  .shots-fan .shot { width: 190px; padding: 5px; border-radius: 10px; }
+  .shots-fan .shot + .shot { margin-left: -36px; }
+  .slide.junkgold .shade { background: linear-gradient(0deg, rgba(20,10,4,.92) 0%, rgba(20,10,4,.45) 40%, rgba(20,10,4,0) 60%); }
   .big-sun { top: 40px; right: 50%; transform: translateX(50%); width: 220px; }
   .slide-tab { padding: 9px 10px 11px; font-size: 13px; }
   .slide-tab small { display: none; }
