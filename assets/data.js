@@ -68,6 +68,11 @@ window.ST_DATA = {
       thumb: 'assets/junkgold/shot-1.webp', thumbPixel: true, link: 'news/2026-12-22-junkgold-1-0-2.html'
     },
     {
+      date: '2026-12-21', cat: 'settlement',
+      ko: '홀드 더 나이트 1.1.0 업데이트 안내', en: 'Hold the Night 1.1.0 update notes',
+      thumb: 'assets/settlement/icon.webp', thumbPixel: true, link: 'news/2026-12-21-settlement-1-1-0.html'
+    },
+    {
       date: '2026-12-21', cat: 'junkgold',
       ko: '정크골드 1.0.1 업데이트 안내', en: 'Junk Gold 1.0.1 update notes',
       thumb: 'assets/junkgold/shot-1.webp', thumbPixel: true, link: 'news/2026-12-21-junkgold-1-0-1.html'
