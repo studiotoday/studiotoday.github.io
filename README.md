@@ -11,6 +11,7 @@ GitHub Pages로 올리는 스튜디오 홈페이지예요. 주소: **https://stu
 | `/news/` | `news/index.html` | 소식 게시판 (분류 버튼, 10개씩 페이지) |
 | `/news/날짜-이름.html` | `news/*.html` | 소식 글 하나하나 |
 | `/privacy/dungeon.html` | `privacy/dungeon.html` | 던전 탐사 개인정보처리방침 (원본 `던전탐사\store\privacy.html`과 같은 내용) |
+| `/privacy/bridge.html` | `privacy/bridge.html` | 브릿지 러시 개인정보처리방침 (게임 설정의 "개인정보" 버튼이 여는 주소) |
 | (없는 주소) | `404.html` | 없는 페이지 안내 |
 
 ## 공통 파일
