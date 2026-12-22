@@ -64,6 +64,11 @@ window.ST_DATA = {
   news: [
     {
       date: '2026-12-23', cat: 'junkgold',
+      ko: '정크골드 1.0.5 업데이트 안내', en: 'Junk Gold 1.0.5 update notes',
+      thumb: 'assets/junkgold/shot-1.webp', thumbPixel: true, link: 'news/2026-12-23-junkgold-1-0-5.html'
+    },
+    {
+      date: '2026-12-23', cat: 'junkgold',
       ko: '정크골드 1.0.4 업데이트 안내', en: 'Junk Gold 1.0.4 update notes',
       thumb: 'assets/junkgold/shot-1.webp', thumbPixel: true, link: 'news/2026-12-23-junkgold-1-0-4.html'
     },
