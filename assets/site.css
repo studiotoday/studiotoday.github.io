@@ -323,13 +323,23 @@ footer { background: var(--bg-soft); border-top: 1px solid var(--line); padding:
   .game-id img { width: 68px; height: 68px; border-radius: 16px; }
 }
 
+/* 브릿지 러시 소개: 세로 화면이라 배경색 + 폰 두 대 */
+.game-hero.bridge .banner { background: radial-gradient(80% 90% at 75% 40%, #b59bff 0%, #7a5cf0 45%, #4b33b8 100%); }
+.game-hero.bridge::after { background: linear-gradient(90deg, rgba(30,18,80,.7), rgba(30,18,80,0) 60%); }
+.game-hero.bridge .phones { z-index: 0; }
+.game-hero.bridge .phone img { height: auto; image-rendering: auto; object-position: center; }
+@media (max-width: 760px) {
+  .game-hero.bridge { background: #2a1a70; }
+  .game-hero.bridge .banner { aspect-ratio: auto; height: 380px; overflow: hidden; }
+  .game-hero.bridge .banner::after { background: linear-gradient(to bottom, rgba(42,26,112,0) 60%, #2a1a70); }
+}
 .shots { display: grid; grid-auto-flow: column; grid-auto-columns: 220px; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 18px; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
 .shots button { padding: 0; border: 0; background: none; cursor: zoom-in; scroll-snap-align: start; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); transition: transform .15s, box-shadow .15s; }
 .shots button:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
 .shots img { width: 100%; aspect-ratio: 1 / 2; object-fit: cover; }
 @media (max-width: 560px) { .shots { grid-auto-columns: 62%; } }
 .shots.wide { grid-auto-columns: 400px; }
-.shots.wide img { aspect-ratio: 16 / 9; image-rendering: pixelated; }
+.shots.wide img { aspect-ratio: 16 / 9; }
 @media (max-width: 560px) { .shots.wide { grid-auto-columns: 86%; } }
 
 .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }

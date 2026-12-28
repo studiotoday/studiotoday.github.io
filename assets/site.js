@@ -84,7 +84,8 @@
   });
   // 소식 카드: <div class="news" data-news-cards data-limit="3">
   document.querySelectorAll('[data-news-cards]').forEach(function (box) {
-    box.innerHTML = DATA.news.slice(0, parseInt(box.dataset.limit || '3', 10)).map(newsCardHTML).join('');
+    var only = box.dataset.cat; // data-cat="junkgold" 이면 그 게임 소식만
+    box.innerHTML = DATA.news.filter(function (n) { return !only || n.cat === only; }).slice(0, parseInt(box.dataset.limit || '3', 10)).map(newsCardHTML).join('');
   });
   // 소식 게시판: <div data-news-board> (분류 버튼 + 10개씩 페이지)
   var board = document.querySelector('[data-news-board]');

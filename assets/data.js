@@ -42,15 +42,15 @@ window.ST_DATA = {
       ko: '정크골드', en: 'Junk Gold',
       genreKo: '골동품 상자 개봉', genreEn: 'Antique box opening',
       platforms: ['mobile'], stores: ['google'], status: 'live', featured: true,
-      poster: 'assets/junkgold/shot-1.webp', posterPos: 'center', pixel: true,
-      link: 'news/2026-12-20-junkgold-0-14-0.html'
+      poster: 'assets/junkgold/poster.webp', posterPos: 'center', pixel: true,
+      link: 'games/junkgold.html'
     },
     {
       ko: '브릿지 러시 (가제)', en: 'Bridge Rush (working title)',
       genreKo: '캐주얼 러너', genreEn: 'Casual runner',
       platforms: ['mobile'], stores: ['google'], status: 'dev', featured: true,
       poster: 'assets/bridge/02_lobby.webp', posterPos: 'center 20%',
-      link: null
+      link: 'games/bridge.html'
     },
     {
       ko: '첫 PC 게임', en: 'Our first PC game',

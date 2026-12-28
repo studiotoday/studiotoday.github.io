@@ -26,8 +26,8 @@ ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 GAMES = {  # 키(=data.js 분류): (한국어, 영어, 표지, 목록 그림, 게임 페이지, 분류 색)
     'dungeon':    ('던전 탐사', 'Dungeon Expedition', 'assets/dungeon/feature.webp', 'assets/dungeon/icon.webp', 'games/dungeon.html', 'green'),
     'settlement': ('홀드 더 나이트', 'Hold the Night', 'assets/settlement/banner-wide.webp', 'assets/settlement/icon.webp', 'games/settlement.html', 'brand'),
-    'junkgold':   ('정크골드', 'Junk Gold', 'assets/junkgold/shot-1.webp', 'assets/junkgold/shot-1.webp', 'games/', 'purple'),
-    'bridge':     ('브릿지 러시', 'Bridge Rush', 'assets/bridge/02_lobby.webp', 'assets/bridge/02_lobby.webp', 'games/', 'purple'),
+    'junkgold':   ('정크골드', 'Junk Gold', 'assets/junkgold/shot-1.webp', 'assets/junkgold/shot-1.webp', 'games/junkgold.html', 'purple'),
+    'bridge':     ('브릿지 러시', 'Bridge Rush', 'assets/bridge/02_lobby.webp', 'assets/bridge/02_lobby.webp', 'games/bridge.html', 'purple'),
 }
 MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 
