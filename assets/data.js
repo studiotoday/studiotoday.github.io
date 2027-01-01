@@ -63,6 +63,11 @@ window.ST_DATA = {
 
   news: [
     {
+      date: '2027-01-01', cat: 'dungeon',
+      ko: '던전 탐사 1.1.0 업데이트 안내', en: 'Dungeon Expedition 1.1.0 update notes',
+      thumb: 'assets/dungeon/icon.webp', thumbPixel: true, link: 'news/2027-01-01-dungeon-1-1-0.html'
+    },
+    {
       date: '2027-01-01', cat: 'junkgold',
       ko: '정크골드 1.1.0 업데이트 안내', en: 'Junk Gold 1.1.0 update notes',
       thumb: 'assets/junkgold/shot-1.webp', thumbPixel: true, link: 'news/2027-01-01-junkgold-1-1-0.html'

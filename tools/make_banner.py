@@ -5,48 +5,36 @@
 → ../assets/dungeon/banner-wide.webp (1920x720)
 """
 import os
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PIXEL = os.path.normpath(os.path.join(HERE, '..', '..', '던전탐사', 'outputs', 'DungeonUnity', 'Assets', 'Resources', 'Pixel'))
 OUT = os.path.normpath(os.path.join(HERE, '..', 'assets', 'dungeon', 'banner-wide.webp'))
 
 
-def sprite(name, scale):
-    im = Image.open(os.path.join(PIXEL, name + '.png')).convert('RGBA')
-    return im.resize((im.width * scale, im.height * scale), Image.NEAREST)
-
-
-def glow(size, colour, radius):
-    g = Image.new('RGBA', size, (0, 0, 0, 0))
-    w, h = size
-    ImageDraw.Draw(g).ellipse((w * .1, h * .1, w * .9, h * .9), fill=colour)
-    return g.filter(ImageFilter.GaussianBlur(radius))
-
-
 def main():
-    W, H = 1920, 720
-    img = Image.new('RGBA', (W, H), (16, 14, 22, 255))
-    room = Image.open(os.path.join(PIXEL, 'room.png')).convert('RGBA')
-    scale = max(W // room.width + 1, H // room.height + 1)
-    room = room.resize((room.width * scale, room.height * scale), Image.NEAREST)
-    img.alpha_composite(room.crop((0, 0, W, H)))
-    img.alpha_composite(Image.new('RGBA', (W, H), (10, 8, 16, 150)))
-    # 파티 뒤 따뜻한 빛, 리치 뒤 차가운 빛
-    img.alpha_composite(glow((900, 560), (255, 180, 90, 120), 90), (560, 230))
-    img.alpha_composite(glow((640, 640), (150, 110, 255, 130), 90), (1330, 60))
-    floor = Image.new('RGBA', (W, 120), (0, 0, 0, 0))
-    ImageDraw.Draw(floor).ellipse((760, 30, W - 30, 110), fill=(0, 0, 0, 150))
-    img.alpha_composite(floor.filter(ImageFilter.GaussianBlur(16)), (0, 560))
-    # 네 영웅
-    s, x = 7, 640
-    for name in ['paladin', 'hero', 'archer', 'mage']:
-        sp = sprite(name, s)
-        img.alpha_composite(sp, (x, 640 - sp.height))
-        x += sp.width - 30
-    lich = sprite('lich', 11)
-    img.alpha_composite(lich, (W - lich.width - 60, 655 - lich.height))
-    img.convert('RGB').save(OUT, 'WEBP', quality=88, method=6)
+    """이끼 동굴 → 성문 → 심연이 어둠으로 이어지고, 영웅과 몬스터가 같은 도트 배율(6배)로 서 있어요. 왼쪽은 글자 자리라 어둡게."""
+    K, w, h = 6, 320, 120
+    img = Image.new('RGBA', (w, h), (12, 12, 24, 255))
+    foot, top = h - 12, 216 - (h - 12)
+    spans = [('bg_moss', -14), ('bg_camp', 96), ('bg_abyss', 206)]
+    for name, x0 in spans:
+        bg = Image.open(os.path.join(PIXEL, name + '.png')).convert('RGB').crop((0, top, 120, top + h))
+        for x in range(120):
+            X = x + x0
+            if not 0 <= X < w:
+                continue
+            edge = min(x, 119 - x) / 26 if X < w - 26 else x / 26
+            d = round(max(0, min(1, edge)) * 5) / 5 * (.45 if name == 'bg_moss' else .85)
+            for y in range(h):
+                c, o = bg.getpixel((x, y)), img.getpixel((X, y))
+                n = tuple(int(b + (v - b) * d) for v, b in zip(c, (12, 12, 24)))
+                img.putpixel((X, y), tuple(max(p, q) for p, q in zip(n, o)) + (255,))
+    for name, x in (('paladin', 96), ('hero', 126), ('archer', 158), ('mage', 188), ('wolf', 222), ('shade', 254), ('lich', 284)):
+        sp = Image.open(os.path.join(PIXEL, name + '.png')).convert('RGBA')
+        img.alpha_composite(sp, (x, foot - sp.height))
+    img = img.resize((w * K, h * K), Image.NEAREST)
+    img.convert('RGB').save(OUT, 'WEBP', quality=90, method=6)
     print(OUT, img.size, os.path.getsize(OUT) // 1024, 'KB')
 
 
