@@ -59,12 +59,12 @@ def footer(base):
 </footer>'''
 
 
-# 보안: 이 사이트 파일과 글꼴 서버만 쓰게 제한 (다른 곳의 스크립트는 실행 안 됨)
+# 보안: 이 사이트 파일과 글꼴 서버, (동의했을 때만 쓰는) 구글 방문 통계만 쓰게 제한 (다른 곳의 스크립트는 실행 안 됨)
 SECURITY_META = (
-    '<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; script-src \'self\'; '
+    '<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; script-src \'self\' https://www.googletagmanager.com; '
     'style-src \'self\' \'unsafe-inline\' https://fonts.googleapis.com https://cdn.jsdelivr.net; '
-    'font-src \'self\' https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src \'self\' data:; '
-    'connect-src \'self\'; object-src \'none\'; base-uri \'self\'; form-action \'none\'; upgrade-insecure-requests">\n'
+    'font-src \'self\' https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src \'self\' data: https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; '
+    'connect-src \'self\' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src \'none\'; base-uri \'self\'; form-action \'none\'; upgrade-insecure-requests">\n'
     '<meta name="referrer" content="strict-origin-when-cross-origin">'
 )
 
